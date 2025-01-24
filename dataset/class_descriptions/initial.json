@@ -1,0 +1,9 @@
+{
+    "classes":
+    {
+        "survey questionaire": "This class is associated with survey questionaire in text format. Typical survey questionaire may contain title,introduction,sections, questions and options to answer questions. The questions can be of any of the following type Multiple choice Questions, Rating Scale Questions, Yes/No Questions, Open-Ended Questions, Matrix Questions, Checkbox Questions, Dropdown Questions, Single-select Questions, Net Promoter Score (NPS) Questions, Picture Choice Questions, Slider Questions, Likert Scale Question",
+
+        "other": "This class is associated with all other text that does not contain survey questionaire in it."
+    }
+    
+}

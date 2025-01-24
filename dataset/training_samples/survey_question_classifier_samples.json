@@ -1,0 +1,14 @@
+{
+    "purpose": "The purpose of the classifier is to identify whether or not a survey questionaire is present in a given text.",
+    "examples":{
+        
+            "text1":{
+                "name": "survey questionaire",
+                "description":"description1"
+            },
+            "text2":{
+                "name":"other",
+                "description":"description2"                
+        }
+    }        
+}
