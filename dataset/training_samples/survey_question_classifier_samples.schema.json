@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SurveyQuestionClassifierSamples",
+  "type": "object",
+  "properties": {
+    "purpose": {
+      "type": "string",
+      "description": "Describes the purpose of the classifier."
+    },
+    "examples": {
+      "type": "object",
+      "description": "Example texts and their classifications.",
+      "patternProperties": {
+        "^.*$": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Class name for the example."
+            },
+            "description": {
+              "type": "string",
+              "description": "Description for the example."
+            }
+          },
+          "required": ["name", "description"],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": ["purpose", "examples"],
+  "additionalProperties": false
+}

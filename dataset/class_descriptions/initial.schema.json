@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ClassDescriptions",
+  "type": "object",
+  "properties": {
+    "classes": {
+      "type": "object",
+      "properties": {
+        "survey questionaire": {
+          "type": "string",
+          "description": "Description for the survey questionaire class."
+        },
+        "other": {
+          "type": "string",
+          "description": "Description for the other class."
+        }
+      },
+      "required": ["survey questionaire", "other"],
+      "additionalProperties": false
+    }
+  },
+  "required": ["classes"],
+  "additionalProperties": false
+}
